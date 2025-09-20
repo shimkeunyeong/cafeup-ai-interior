@@ -1,0 +1,5 @@
+{
+  "name": "CafeUp AI Interior Designer",
+  "description": "An AI-powered tool to reimagine your space. Upload an interior photo, select a design concept like Nordic or Industrial, and receive a photorealistic redesign. The app also analyzes the new design to suggest relevant shopping items.",
+  "requestFramePermissions": []
+}
